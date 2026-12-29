@@ -1,0 +1,21 @@
+<% layout ("/layouts/boilerPlate") %>
+
+    <div class="row mt-4">
+        <h1 class="col-8 offset-4">Login WanderLust</h1>
+        <div class="col-8 offset-2">
+            <form action="/login" method="POST" novalidate class="needs-validation">
+                <div class="mb-3">
+                    <label for="username" class="from-label">Username</label>
+                    <input name="username" id="username" type="text" class="form-control" required>
+                </div>
+
+                <div class="mb-3">
+                    <label for="password" class="from-label">Password</label>
+                    <input name="password" id="password" type="password" class="form-control" required>
+                </div>
+
+                <button type="submit" class="btn btn-outline-primary col-2 offset-5 mb-5">Login</button>
+                <br><br><br><br><br>
+            </form>
+        </div>
+    </div>

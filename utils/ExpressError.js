@@ -1,0 +1,8 @@
+class ExpressError extends Error {
+  constructor(statusCode, message) {
+    super(message);
+    this.statuscode = statusCode;
+  }
+}
+
+module.exports = ExpressError;

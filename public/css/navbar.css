@@ -1,0 +1,99 @@
+/* navbar-1 */
+
+.search-inp {
+  border-radius: 1.5rem;
+  padding: 0.5rem 3rem 0.5rem 0.5rem;
+}
+
+.search-inp:focus {
+  border-color: rgb(190, 15, 61);
+  box-shadow: 0 0 0 4px rgb(190, 15, 61, 0.25);
+  border-radius: 1rem;
+}
+
+.search-btn {
+  padding: 0 1rem 0 1rem;
+  border-radius: 1.5rem;
+}
+
+.search-btn i {
+  display: inline;
+  margin-right: 0.5rem;
+}
+
+
+
+/* navbar-2  */
+#filter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  row-gap: 1rem;
+  margin-top: 1rem;
+}
+
+.filter {
+  text-align: center;
+  margin-right: 2rem;
+  opacity: 0.7;
+  transition: all 0.2s ease;
+}
+
+.filter p {
+  font-size: 0.8rem;
+}
+
+.filter:hover {
+  opacity: 1;
+  font-weight: 400;
+}
+
+.taxinfo {
+  display: none;
+}
+
+
+.tax-toggle {
+  border: 1px solid black;
+  border-radius: 1.5rem;
+  height: 3.5rem;
+  padding: 1rem;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.tax-toggle:hover {
+  background-color: #f2f2f2;
+}
+.hover-lift {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+  border-radius: 1rem;
+}
+
+.hover-lift:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.18);
+}
+
+.hover-lift .card-body {
+  padding: 0.5rem 0.75rem;
+}
+
+.hover-lift:hover .card-img-top {
+  opacity: 0.85;
+}
+
+.card-text {
+  text-align: center;
+}
+
+
+#filter {
+  flex-wrap: wrap;
+  row-gap: 1rem;
+}
